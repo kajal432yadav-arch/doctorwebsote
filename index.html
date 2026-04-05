@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Healix Hospital | Your Health, Our Priority</title>
+    <meta name="description" content="Healix Hospital provides top-tier healthcare with 10+ years of experience. Book your appointment today.">
+    <!-- OG Tags -->
+    <meta property="og:title" content="Healix Hospital - Modern Healthcare">
+    <meta property="og:description" content="Dedicated to excellence in medical care and patient safety.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <i data-lucide="plus-square"></i> Healix Hospital
+        </a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div style="display: flex; align-items: center; gap: 16px;">
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                <i data-lucide="moon"></i>
+            </button>
+            <a href="appointment.html" class="btn-appointment">Book Appointment</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Your Health, Our <span style="color: var(--primary);">Global Priority</span></h1>
+            <p>Advancing healthcare through technology and compassion. Our dedicated team of experts is here to provide you with the best medical care possible.</p>
+            <div style="display: flex; gap: 16px;">
+                <a href="appointment.html" class="btn-appointment">Book Now <i data-lucide="arrow-right" style="width: 18px; display: inline-block; vertical-align: middle;"></i></a>
+                <a href="contact.html" class="btn-appointment" style="background: transparent; color: var(--primary); border: 2px solid var(--primary);">Contact Us</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?q=80&w=800" alt="Modern Hospital Lobby with Doctor">
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" style="background: #fff;">
+        <div class="section-title">
+            <h2>Our Specialized Services</h2>
+            <p>Comprehensive care tailored to your needs</p>
+        </div>
+        <div class="grid-container">
+            <div class="card">
+                <i data-lucide="ambulance" class="card-icon"></i>
+                <h3>Emergency Care</h3>
+                <p>24/7 high-intensity emergency response team ready to assist you any time.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="stethoscope" class="card-icon"></i>
+                <h3>OPD Services</h3>
+                <p>Specialized outpatient consultations with our top-tier medical experts.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="test-tube-2" class="card-icon"></i>
+                <h3>Lab Testing</h3>
+                <p>State-of-the-art diagnostic laboratory for accurate and fast results.</p>
+            </div>
+            <div class="card">
+                <i data-lucide="pill" class="card-icon"></i>
+                <h3>Pharmacy</h3>
+                <p>In-house pharmacy stocked with essential medicines and healthcare products.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section style="background: var(--background);">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+            <div style="position: relative;">
+                <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="Hospital interior" style="width: 100%; border-radius: var(--radius); box-shadow: var(--shadow-lg);">
+                <div style="position: absolute; bottom: -30px; right: -30px; background: var(--primary); color: white; padding: 40px; border-radius: var(--radius); text-align: center;">
+                    <h3 style="font-size: 2.5rem;">10+</h3>
+                    <p>Years of Experience</p>
+                </div>
+            </div>
+            <div>
+                <h2 style="font-size: 2.5rem; margin-bottom: 24px;">Dedicated to Excellence in Healthcare</h2>
+                <p style="margin-bottom: 20px; color: var(--text-muted);">Healix Hospital was founded on the principle of providing high-quality, compassionate care to every patient who walks through our doors. Our commitment to excellence has made us a leader in the medical field.</p>
+                <ul style="list-style: none; margin-bottom: 32px;">
+                    <li style="margin-bottom: 12px;"><i data-lucide="check-circle" style="color: var(--success); vertical-align: middle;"></i> Advanced Robotic Surgery</li>
+                    <li style="margin-bottom: 12px;"><i data-lucide="check-circle" style="color: var(--success); vertical-align: middle;"></i> Personalized Treatment Plans</li>
+                    <li style="margin-bottom: 12px;"><i data-lucide="check-circle" style="color: var(--success); vertical-align: middle;"></i> Patient-Centered Environment</li>
+                </ul>
+                <a href="#" class="btn-appointment">Learn More About Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Preview -->
+    <section>
+        <div class="section-title">
+            <h2>Meet Our Experts</h2>
+            <p>Our world-class doctors are here for you</p>
+        </div>
+        <div class="grid-container">
+            <div class="doctor-card">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&h=600&q=80" alt="Dr. Arun Sharma" class="doctor-img">
+                <div class="doctor-info">
+                    <span class="specialization">Cardiology Specialist</span>
+                    <h3>Dr. Arun Sharma</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">15+ Years Experience</p>
+                    <a href="appointment.html" class="btn-appointment" style="width: 100%; display: block; text-align: center;">Book Appointment</a>
+                </div>
+            </div>
+            <div class="doctor-card">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71f1536780?q=80&w=600" alt="Dr. Priya Gupta" class="doctor-img">
+                <div class="doctor-info">
+                    <span class="specialization">Neurology Expert</span>
+                    <h3>Dr. Priya Gupta</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">12+ Years Experience</p>
+                    <a href="appointment.html" class="btn-appointment" style="width: 100%; display: block; text-align: center;">Book Appointment</a>
+                </div>
+            </div>
+            <div class="doctor-card">
+                <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&h=600&q=80" alt="Dr. Sameer Khan" class="doctor-img">
+                <div class="doctor-info">
+                    <span class="specialization">Pediatrics</span>
+                    <h3>Dr. Sameer Khan</h3>
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">8+ Years Experience</p>
+                    <a href="appointment.html" class="btn-appointment" style="width: 100%; display: block; text-align: center;">Book Appointment</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Statistics Section -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <i data-lucide="users" class="stat-icon"></i>
+                <h3 class="counter" data-target="15000">0</h3>
+                <p>Happy Patients</p>
+            </div>
+            <div class="stat-item">
+                <i data-lucide="user-plus" class="stat-icon"></i>
+                <h3 class="counter" data-target="50">0</h3>
+                <p>Specialist Doctors</p>
+            </div>
+            <div class="stat-item">
+                <i data-lucide="building-2" class="stat-icon"></i>
+                <h3 class="counter" data-target="20">0</h3>
+                <p>Departments</p>
+            </div>
+            <div class="stat-item">
+                <i data-lucide="award" class="stat-icon"></i>
+                <h3 class="counter" data-target="10">0</h3>
+                <p>Years of Excellence</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section style="background: var(--surface);">
+        <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+            <p>Here are some common questions we get from patients</p>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-header">
+                    <h3>What should I bring to my first appointment?</h3>
+                    <i data-lucide="chevron-down" class="faq-icon"></i>
+                </div>
+                <div class="faq-content">
+                    <p>Please bring your photo ID, insurance card, any relevant prior medical records, and a list of current medications.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-header">
+                    <h3>Do you offer telemetry and virtual consultations?</h3>
+                    <i data-lucide="chevron-down" class="faq-icon"></i>
+                </div>
+                <div class="faq-content">
+                    <p>Yes, we offer secure virtual consultations. You can book a telehealth appointment via our online portal.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-header">
+                    <h3>Are your emergency services available 24/7?</h3>
+                    <i data-lucide="chevron-down" class="faq-icon"></i>
+                </div>
+                <div class="faq-content">
+                    <p>Our emergency department is fully equipped and staffed 24 hours a day, 7 days a week, 365 days a year.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section style="background: var(--background);">
+        <div class="section-title">
+            <h2>Patient Stories</h2>
+            <p>Listen to what our patients have to say</p>
+        </div>
+        <div class="grid-container">
+            <div class="card" style="text-align: left;">
+                <div style="color: #fbbf24; margin-bottom: 16px;">
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                </div>
+                <p style="font-style: italic; margin-bottom: 24px;">"The care I received at Healix Hospital was exceptional. The doctors were attentive and the facilities were top-notch."</p>
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: #ccc;"></div>
+                    <div>
+                        <h4 style="margin: 0;">Rajesh V.</h4>
+                        <small style="color: var(--text-muted);">Heart Surgery Patient</small>
+                    </div>
+                </div>
+            </div>
+            <div class="card" style="text-align: left;">
+                <div style="color: #fbbf24; margin-bottom: 16px;">
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                    <i data-lucide="star" style="fill: #fbbf24;"></i>
+                </div>
+                <p style="font-style: italic; margin-bottom: 24px;">"Best pediatric care in the city. Dr. Khan was so gentle with my daughter. Highly recommended!"</p>
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="width: 40px; height: 40px; border-radius: 50%; background: #ccc;"></div>
+                    <div>
+                        <h4 style="margin: 0;">Anjali S.</h4>
+                        <small style="color: var(--text-muted);">Mother of patient</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h2>Healix Hospital</h2>
+                <p style="color: #94a3b8; margin-bottom: 20px;">Dedicated healthcare with compassion and excellence for over 10 years.</p>
+                <div style="display: flex; gap: 16px;">
+                    <a href="#"><i data-lucide="facebook"></i></a>
+                    <a href="#"><i data-lucide="twitter"></i></a>
+                    <a href="#"><i data-lucide="instagram"></i></a>
+                    <a href="#"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="doctors.html">Find a Doctor</a></li>
+                    <li><a href="doctors.html#services">Services</a></li>
+                    <li><a href="appointment.html">Book Appointment</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Our Departments</h3>
+                <ul>
+                    <li><a href="#">Cardiology</a></li>
+                    <li><a href="#">Neurology</a></li>
+                    <li><a href="#">Pediatrics</a></li>
+                    <li><a href="#">Orthopedics</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Contact Info</h3>
+                <p style="color: #94a3b8;"><i data-lucide="map-pin" style="width: 14px; margin-right: 8px;"></i> 123 Healthcare Way, Medicity</p>
+                <p style="color: #94a3b8;"><i data-lucide="phone" style="width: 14px; margin-right: 8px;"></i> +1 (555) 000-1234</p>
+                <p style="color: #94a3b8;"><i data-lucide="mail" style="width: 14px; margin-right: 8px;"></i> info@healix.com</p>
+            </div>
+        </div>
+        <div style="border-top: 1px solid #1e293b; padding-top: 30px; text-align: center; color: #64748b; font-size: 0.9rem;">
+            &copy; 2026 Healix Hospital. All rights reserved.
+        </div>
+    </footer>
+
+    <div class="back-to-top" id="backToTop">
+        <i data-lucide="chevron-up"></i>
+    </div>
+
+    <!-- Chatbot Widget -->
+    <div class="chat-widget">
+        <div class="chat-container" id="chatContainer">
+            <div class="chat-header">
+                <div style="display: flex; align-items: center; gap: 12px;">
+                    <div style="width: 32px; height: 32px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: var(--primary);">
+                        <i data-lucide="bot" style="width: 20px;"></i>
+                    </div>
+                    <div>
+                        <h4 style="margin: 0; color: white;">Healix Support</h4>
+                        <small style="color: rgba(255,255,255,0.8);">Typically replies instantly</small>
+                    </div>
+                </div>
+                <i data-lucide="x" style="cursor: pointer; color: white;" id="closeChat"></i>
+            </div>
+            <div class="chat-body" id="chatBody">
+                <div class="chat-msg received">
+                    Hi there! How can I help you today?
+                </div>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chatInput" placeholder="Type a message..." autocomplete="off">
+                <button id="sendChat"><i data-lucide="send"></i></button>
+            </div>
+        </div>
+        <div class="chat-toggle" id="chatToggle">
+            <i data-lucide="message-square"></i>
+        </div>
+    </div>
+
+    <!-- Appointment Notification Area -->
+    <div id="appointmentToast" style="display: none; position: fixed; bottom: 100px; right: 30px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.15); z-index: 1001; max-width: 320px; border-left: 5px solid #2563eb; animation: slideIn 0.5s ease-out;">
+        <h4 style="margin-bottom: 8px; display: flex; align-items: center; gap: 8px; color: #2563eb;"><i data-lucide="bell"></i> Latest Booking</h4>
+        <div id="toastContent" style="font-size: 0.9rem; color: #64748b; margin-bottom: 12px;"></div>
+        <button onclick="this.parentElement.style.display='none'" style="border: none; background: #f1f5f9; padding: 6px 12px; border-radius: 6px; cursor: pointer; font-size: 0.8rem; font-weight: 600;">Dismiss</button>
+    </div>
+
+    <style>
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+    </style>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
